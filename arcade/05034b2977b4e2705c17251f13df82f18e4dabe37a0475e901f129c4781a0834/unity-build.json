@@ -1,0 +1,14 @@
+{
+    "gameId": "arcade",
+    "loaderUrl": "Build/arcade.loader.js",
+    "dataUrl": "Build/arcade.data.unityweb",
+    "frameworkUrl": "Build/arcade.framework.js.unityweb",
+    "codeUrl": "Build/arcade.wasm.unityweb",
+    "companyName": "DefaultCompany",
+    "productName": "arcade",
+    "productVersion": "1.0",
+    "unityVersion": "6000.6.3f1",
+    "builtAt": "2026-12-19T05:39:06.0985290Z",
+    "sourceHash": "05034b2977b4e2705c17251f13df82f18e4dabe37a0475e901f129c4781a0834",
+    "cdnBase": "https://crunky76.github.io/splender-unity-builds/arcade/05034b2977b4e2705c17251f13df82f18e4dabe37a0475e901f129c4781a0834/"
+}
